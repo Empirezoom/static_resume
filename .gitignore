@@ -3,4 +3,24 @@
 *.tmp
 .DS_Store
 Thumbs.db
+node_modules/
+dist/
+__pycache__/
+*.pyc
+scratch/
+vendor.zip
+Primary_School_Certificate*
+PASTOR_TUNJI*
+Hon_Lateef_Ashimi_Somolu_LG_Chairman/
+Amatek_FinTech_App*
+Anthony_Matthew_Gemini_Brain_Context*
+Master_Cover_Letter*
+Saturday_Prayer_Guide*
+build_*prayer_pdf.py
+FILE/IMG_*
+1781296344896.jpeg
+bairesdev_verified_milestone.jpg
+EmpireCodes_Telemetry_Safe_WhatsApp.png
+
+
 

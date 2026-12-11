@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTech Architecture Masterclass: ACID & Transactions</title>
+    <style>
+        :root {
+            --bg-body: #0d1117;
+            --bg-card: #161b22;
+            --border: #30363d;
+            --text-primary: #e6edf3;
+            --text-secondary: #8b949e;
+            --accent-cyan: #38bdf8;
+            --accent-green: #3fb950;
+            --accent-purple: #bc8cff;
+            --accent-yellow: #d29922;
+            --accent-red: #f85149;
+            --code-bg: #1f242c;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            padding: 30px 16px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 820px;
+            width: 100%;
+        }
+
+        header {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent-cyan);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .author-line {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        .author-line b { color: var(--accent-cyan); }
+
+        .scenario-box {
+            background: rgba(56, 189, 248, 0.08);
+            border-left: 4px solid var(--accent-cyan);
+            border-radius: 0 8px 8px 0;
+            padding: 16px;
+            margin: 24px 0;
+            font-size: 14.5px;
+        }
+
+        .scenario-box strong { color: var(--accent-cyan); }
+
+        .acid-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 22px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+        .acid-title {
+            font-size: 18px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .letter-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            font-weight: 800;
+            font-size: 16px;
+            color: #0d1117;
+        }
+
+        .pill-a { background: var(--accent-cyan); }
+        .pill-c { background: var(--accent-green); }
+        .pill-i { background: var(--accent-yellow); }
+        .pill-d { background: var(--accent-purple); }
+
+        .rule-tag {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        .section-sub {
+            font-weight: 700;
+            font-size: 13.5px;
+            color: var(--accent-cyan);
+            margin-top: 10px;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        p { font-size: 14.5px; color: #c9d1d9; margin-bottom: 10px; }
+
+        code {
+            background: var(--code-bg);
+            border: 1px solid var(--border);
+            color: #ff7b72;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+            font-size: 13px;
+        }
+
+        ul { padding-left: 20px; margin-bottom: 10px; }
+        li { font-size: 14px; color: #c9d1d9; margin-bottom: 6px; }
+
+        .qa-card {
+            background: #11161d;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 18px;
+            margin-bottom: 16px;
+        }
+
+        .qa-q {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--accent-yellow);
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: rgba(63, 185, 80, 0.1);
+            border: 1px solid rgba(63, 185, 80, 0.3);
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 24px;
+            font-size: 14px;
+            color: #3fb950;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            font-size: 12px;
+            color: var(--text-secondary);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="badge">FinTech & Fraud Architecture Guide</div>
+            <h1>The ACID & Financial Transactions Masterclass</h1>
+            <div class="author-line">
+                Curated for <b>Anthony Oluwaseun Matthew</b> | Lead Software Architect & FinTech Systems Engineer
+            </div>
+        </header>
+
+        <div class="scenario-box">
+            <strong>💡 The Guiding Real-World Scenario:</strong><br/>
+            You (Anthony) are transferring <b>₦50,000</b> from your <b>Moniepoint</b> account to a merchant on <b>Jumia</b>. Let's see how each pillar of ACID guarantees financial integrity.
+        </div>
+
+        <!-- Atomicity -->
+        <div class="acid-card">
+            <div class="acid-title">
+                <span class="letter-pill pill-a">A</span>
+                <span>Atomicity</span>
+                <span class="rule-tag">"All or Nothing"</span>
+            </div>
+            <div class="section-sub">The Iron Rule:</div>
+            <p>A financial transaction cannot be half-done. Either <b>every single step succeeds</b>, or the entire operation is rolled back as if nothing ever happened.</p>
+            
+            <div class="section-sub">The Real-World Transfer:</div>
+            <ul>
+                <li><b>Step 1:</b> Debit ₦50,000 from Anthony's Moniepoint balance.</li>
+                <li><b>Step 2:</b> Credit ₦50,000 to the Jumia Merchant's ledger.</li>
+            </ul>
+
+            <div class="section-sub">How Atomicity Saves You:</div>
+            <p>If Step 1 succeeds, but Step 2 fails because Jumia's server or the receiving bank network crashed, the database engine executes an immediate <code>ROLLBACK</code>. Your ₦50,000 is put right back into your Moniepoint account. <b>Money cannot vanish into thin air.</b></p>
+        </div>
+
+        <!-- Consistency -->
+        <div class="acid-card">
+            <div class="acid-title">
+                <span class="letter-pill pill-c">C</span>
+                <span>Consistency</span>
+                <span class="rule-tag">"Invariants Can Never Be Broken"</span>
+            </div>
+            <div class="section-sub">The Iron Rule:</div>
+            <p>The database must transition from one legally valid state to another. All business invariants, foreign keys, and check constraints remain strictly intact.</p>
+            
+            <div class="section-sub">The Real-World Check:</div>
+            <p>If your account balance is ₦30,000, you cannot send ₦50,000 unless you have an approved overdraft limit. The constraint <code>CHECK (balance >= 0)</code> protects the bank from negative balances.</p>
+
+            <div class="section-sub">Accounting Ledger Equality:</div>
+            <p>In double-entry financial accounting: <b>Sum of all Debits MUST equal Sum of all Credits</b>. Consistency guarantees that ₦50,000 leaving one account equals exactly ₦50,000 arriving in the receiving account, with zero arithmetic variance.</p>
+        </div>
+
+        <!-- Isolation -->
+        <div class="acid-card">
+            <div class="acid-title">
+                <span class="letter-pill pill-i">I</span>
+                <span>Isolation</span>
+                <span class="rule-tag">"No Concurrency Collisions / Race Conditions"</span>
+            </div>
+            <div class="section-sub">The Iron Rule:</div>
+            <p>Concurrent transactions executing simultaneously must yield the exact same result as if they ran serially, one after another.</p>
+            
+            <div class="section-sub">The Classic Double-Spend Attack:</div>
+            <ul>
+                <li>You have <b>₦50,000</b> in your account.</li>
+                <li>At <b>12:00:00.000</b>, you swipe your card at a POS terminal.</li>
+                <li>At the <b>exact same millisecond (12:00:00.000)</b>, an online Jumia checkout attempts to charge ₦50,000.</li>
+            </ul>
+
+            <div class="section-sub">How Isolation Prevents Fraud:</div>
+            <p>Without isolation, both processes read <code>balance = 50,000</code> simultaneously, both approve, and you withdraw ₦100,000 from a ₦50,000 account! With row-level isolation (e.g. <code>SELECT ... FOR UPDATE</code>), Transaction A locks the row, debits the ₦50,000, and commits. Transaction B is forced to wait, reads the new balance of ₦0, and is immediately rejected with <b>"Insufficient Funds"</b>.</p>
+        </div>
+
+        <!-- Durability -->
+        <div class="acid-card">
+            <div class="acid-title">
+                <span class="letter-pill pill-d">D</span>
+                <span>Durability</span>
+                <span class="rule-tag">"Survives Explosions & Power Outages"</span>
+            </div>
+            <div class="section-sub">The Iron Rule:</div>
+            <p>Once a transaction commits and returns <b>HTTP 200 / Response 00 (Successful)</b>, its state is non-volatile and permanently recorded on disk.</p>
+            
+            <div class="section-sub">The Real-World Disaster:</div>
+            <p>The exact millisecond you receive your debit alert, the bank's data center loses main power, and servers abruptly shut down.</p>
+
+            <div class="section-sub">How Durability Protects Data:</div>
+            <p>Because the transaction was flushed to the <b>Write-Ahead Log (WAL)</b> on non-volatile storage, when servers reboot 10 minutes later, the database replays the log. Your transaction is 100% preserved. The bank cannot "forget" that your transfer happened.</p>
+        </div>
+
+        <!-- Top Interview Questions -->
+        <h2 style="font-size: 20px; margin: 30px 0 16px; color: var(--accent-cyan);">Top FinTech & Fraud Interview Questions</h2>
+
+        <div class="qa-card">
+            <div class="qa-q">Q1: What is an Idempotency Key, and why is it mandatory in payments?</div>
+            <p><b>Answer:</b> An Idempotency Key is a unique token (UUID) sent in the HTTP header of a payment request. If a customer double-clicks "Pay", or if a network blip causes the client app to retry the request, the payment gateway checks the key.</p>
+            <p>If the key was already processed, the server returns the previous success response immediately <b>without charging the customer's card a second time</b>.</p>
+            <p style="font-size: 12.5px; color: var(--text-secondary);"><i>(We built this directly into EmpireSwitch via <code>storage.check_idempotency()</code>).</i></p>
+        </div>
+
+        <div class="qa-card">
+            <div class="qa-q">Q2: What is the fundamental difference between a Chargeback and a Refund?</div>
+            <p><b>Answer:</b></p>
+            <ul>
+                <li><b>Refund:</b> Initiated voluntarily by the merchant (e.g., Jumia cancels an order because the merchant ran out of stock and sends your money back).</li>
+                <li><b>Chargeback:</b> Forced by the customer's bank / card scheme (Visa/Mastercard) because the cardholder reported: <i>"I did not authorize this transaction / My card was stolen / Goods were never delivered."</i></li>
+            </ul>
+            <p>Chargebacks incur severe merchant penalty fees ($15 - $25 per dispute) and if a merchant's chargeback ratio exceeds <b>1.0%</b>, payment gateways will ban their account!</p>
+        </div>
+
+        <div class="highlight-box">
+            🎯 You now have the architectural and financial foundation of an Elite Systems Engineer. Study this anytime!
+        </div>
+
+        <footer>
+            EmpireCodes Engineering • Lead Software Architect: Anthony Oluwaseun Matthew • 2026
+        </footer>
+    </div>
+</body>
+</html>
+
