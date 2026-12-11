@@ -4,7 +4,7 @@
 **Canadian Target NOC:** 21231 / 21232 (TEER 1: Software Engineers & Developers) • Relocation Ready (Canada PR / GTS / Ontario RCIP / Remote)
 
 Lagos, Nigeria (Relocation Ready — Canada / Global Remote) • **Call:** +234 813 536 2561 • **WhatsApp:** +234 817 305 7810 • **Email:** matthew@empirecodes.com.ng / matthew123224@gmail.com  
-**Portfolio:** https://empirecodes.com.ng • **Social/Live App:** https://blog.empirecodes.com.ng • **Switch Gateway:** https://empirecodes.com.ng/empireswitchv2/ • **GitHub:** https://github.com/Empirezoom • **LinkedIn:** https://linkedin.com/in/anthony-oluwaseun-3b9a71332
+**Portfolio:** https://empirecodes.com.ng • **Social/Live App:** https://blog.empirecodes.com.ng • **Switch Gateway:** https://empirecodes.com.ng/empireswitchv2/ • **GitHub:** https://github.com/Empirezoom • **LinkedIn:** https://linkedin.com/in/oluwaseun-anthony-3b9a71332
 
 ---
 

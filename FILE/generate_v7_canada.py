@@ -196,7 +196,7 @@ def build_pdf(filename):
         "<b>Email:</b> matthew@empirecodes.com.ng | matthew123224@gmail.com • "
         "<b>Portfolio:</b> <a href='https://empirecodes.com.ng' color='#0284C7'><u>empirecodes.com.ng</u></a> • "
         "<b>GitHub:</b> <a href='https://github.com/Empirezoom' color='#0284C7'><u>github.com/Empirezoom</u></a> • "
-        "<b>LinkedIn:</b> <a href='https://linkedin.com/in/anthony-oluwaseun-3b9a71332' color='#0284C7'><u>linkedin.com/in/anthony-oluwaseun-3b9a71332</u></a>"
+        "<b>LinkedIn:</b> <a href='https://linkedin.com/in/oluwaseun-anthony-3b9a71332' color='#0284C7'><u>linkedin.com/in/oluwaseun-anthony-3b9a71332</u></a>"
     )
     story.append(Paragraph(contacts_line, contact_style))
     story.append(Spacer(1, 5))

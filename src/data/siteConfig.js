@@ -95,7 +95,7 @@ export const CMDK_ACTIONS = [
   { title: "Open Architecture & Sprint Estimator", tag: "QUOTE", action: function () { location.hash = "#estimator"; } },
   { title: "Chat with AI Secretary (@empirecodes_bot)", tag: "TELEGRAM", action: function () { window.openTelegramBotModal(); } },
   { title: "Open GitHub (@Empirezoom Repositories)", tag: "GITHUB", action: function () { window.open("https://github.com/Empirezoom", "_blank"); } },
-  { title: "Open LinkedIn Profile (Anthony Matthew)", tag: "LINKEDIN", action: function () { window.open("https://linkedin.com/in/anthony-oluwaseun-3b9a71332/", "_blank"); } },
+  { title: "Open LinkedIn Profile (Anthony Matthew)", tag: "LINKEDIN", action: function () { window.open("https://linkedin.com/in/oluwaseun-anthony-3b9a71332/", "_blank"); } },
   { title: "Open Facebook Profile", tag: "FACEBOOK", action: function () { window.open("https://www.facebook.com/profile.php?id=61595900098151", "_blank"); } },
   { title: "Open TikTok (@empirecodes.com.ng)", tag: "TIKTOK", action: function () { window.open("https://www.tiktok.com/@empirecodes.com.ng", "_blank"); } },
   { title: "Open Telegram Bot Direct (t.me/empirecodes_bot)", tag: "BOT", action: function () { window.open("https://t.me/empirecodes_bot", "_blank"); } },

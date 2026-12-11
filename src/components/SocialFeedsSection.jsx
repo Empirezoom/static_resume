@@ -29,7 +29,7 @@ export default function SocialFeedsSection() {
                 {/* SLIDE 0: LINKEDIN */}
                 <article className="swiper-slide social-embed-card" data-platform="linkedin">
                   <div className="soc-embed-topbar">
-                    <div className="soc-url-bar"><i className="fas fa-lock" style={{color: "#34d399"}}></i> linkedin.com/in/anthony-oluwaseun-3b9a71332</div>
+                    <div className="soc-url-bar"><i className="fas fa-lock" style={{color: "#34d399"}}></i> linkedin.com/in/oluwaseun-anthony-3b9a71332</div>
                     <span className="soc-live-pill"><span className="pulse-dot" style={{width: "5px", height: "5px"}}></span> LIVE</span>
                   </div>
                   <div className="soc-embed-banner is-li">
@@ -38,17 +38,17 @@ export default function SocialFeedsSection() {
                   <div className="soc-embed-body">
                     <div className="soc-avatar-row">
                       <div className="soc-avatar-badge"><img src="vendor/art/founder-portrait.jpg" width="56" height="56" alt="Anthony Oluwaseun Matthew on LinkedIn" /></div>
-                      <a href="https://linkedin.com/in/anthony-oluwaseun-3b9a71332/" target="_blank" rel="noopener" className="btn btn-sm" style={{background: "#0a66c2", borderColor: "#0a66c2", color: "#fff", fontSize: "0.7rem", padding: "6px 12px"}}>Connect <i className="fas fa-external-link-alt"></i></a>
+                      <a href="https://linkedin.com/in/oluwaseun-anthony-3b9a71332/" target="_blank" rel="noopener" className="btn btn-sm" style={{background: "#0a66c2", borderColor: "#0a66c2", color: "#fff", fontSize: "0.7rem", padding: "6px 12px"}}>Connect <i className="fas fa-external-link-alt"></i></a>
                     </div>
                     <h3 className="soc-profile-name">Anthony Oluwaseun Matthew <i className="fas fa-check-circle" style={{color: "#38bdf8", fontSize: "0.8rem"}} title="Verified Profile"></i></h3>
-                    <div className="soc-profile-handle">in/anthony-oluwaseun-3b9a71332 &bull; Lagos, Nigeria</div>
+                    <div className="soc-profile-handle">in/oluwaseun-anthony-3b9a71332 &bull; Lagos, Nigeria</div>
                     <p className="soc-profile-bio">Senior Full-Stack Web, Mobile (Android &amp; iOS) &amp; FinTech Engineer &bull; B.Tech Mathematics (Operations Research) &bull; Instructor of 100+ developers.</p>
                     <div className="soc-preview-widget">
                       <div style={{fontSize: "0.68rem", fontFamily: "var(--font-mono)", color: "var(--emerald-bright)", marginBottom: "5px"}}>FEATURED ARCHITECTURE UPDATE</div>
                       <div style={{fontSize: "0.75rem", lineHeight: "1.45", color: "var(--text-soft)"}}>Engineered <strong>EmpireSwitch 2.0</strong> multi-gateway payment failover across Paystack, Flutterwave &amp; Monnify with sub-second circuit breaking.</div>
                     </div>
                     <div className="soc-card-footer">
-                      <span className="pill cyan" style={{fontSize: "0.62rem"}}>Open to Remote / Senior Roles</span>{" "}<a href="https://linkedin.com/in/anthony-oluwaseun-3b9a71332/" target="_blank" rel="noopener" style={{fontSize: "0.72rem", color: "var(--cyan)", fontWeight: "700"}}>View Full Feed &rarr;</a>
+                      <span className="pill cyan" style={{fontSize: "0.62rem"}}>Open to Remote / Senior Roles</span>{" "}<a href="https://linkedin.com/in/oluwaseun-anthony-3b9a71332/" target="_blank" rel="noopener" style={{fontSize: "0.72rem", color: "var(--cyan)", fontWeight: "700"}}>View Full Feed &rarr;</a>
                     </div>
                   </div>
                 </article>

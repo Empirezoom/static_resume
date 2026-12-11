@@ -308,7 +308,7 @@ html_content = """<!DOCTYPE html>
     <div class="contact-strip" style="margin-top: 1px;">
       <b>Portfolio:</b> <a href="https://empirecodes.com.ng">empirecodes.com.ng</a><span class="contact-separator">•</span>
       <b>GitHub:</b> <a href="https://github.com/Empirezoom">github.com/Empirezoom</a><span class="contact-separator">•</span>
-      <b>LinkedIn:</b> <a href="https://linkedin.com/in/anthony-oluwaseun-3b9a71332">linkedin.com/in/anthony-oluwaseun-3b9a71332</a>
+      <b>LinkedIn:</b> <a href="https://linkedin.com/in/oluwaseun-anthony-3b9a71332">linkedin.com/in/oluwaseun-anthony-3b9a71332</a>
     </div>
   </div>
 

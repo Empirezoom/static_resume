@@ -258,7 +258,7 @@ def build_v8_html(is_canada: bool) -> str:
     <div class="contact-line">
       Portfolio: <a href="https://empirecodes.com.ng">empirecodes.com.ng</a><span class="sep">|</span>
       GitHub: <a href="https://github.com/Empirezoom">github.com/Empirezoom</a><span class="sep">|</span>
-      LinkedIn: <a href="https://linkedin.com/in/anthony-oluwaseun-3b9a71332">linkedin.com/in/anthony-oluwaseun-3b9a71332</a>
+      LinkedIn: <a href="https://linkedin.com/in/oluwaseun-anthony-3b9a71332">linkedin.com/in/oluwaseun-anthony-3b9a71332</a>
     </div>
   </div>
 

@@ -338,7 +338,7 @@ def build_resume_html(is_canada: bool) -> str:
       <b>Social/Live App:</b> <a href="https://blog.empirecodes.com.ng">blog.empirecodes.com.ng</a><span class="contact-sep">•</span>
       <b>Switch Gateway:</b> <a href="https://empirecodes.com.ng/empireswitchv2/">empirecodes.com.ng/empireswitchv2</a><span class="contact-sep">•</span>
       <b>GitHub:</b> <a href="https://github.com/Empirezoom">github.com/Empirezoom</a><span class="contact-sep">•</span>
-      <b>LinkedIn:</b> <a href="https://linkedin.com/in/anthony-oluwaseun-3b9a71332">linkedin.com/in/anthony-oluwaseun-3b9a71332</a>
+      <b>LinkedIn:</b> <a href="https://linkedin.com/in/oluwaseun-anthony-3b9a71332">linkedin.com/in/oluwaseun-anthony-3b9a71332</a>
     </div>
   </div>
 
