@@ -13,7 +13,6 @@ const PUBLIC_FILES = new Set([
   "dex.svg",
   "empirecodes_logo.jpg",
   "logo.jpg",
-  "policy.html",
 ]);
 
 const ALLOWED_LOCAL_PREFIXES = ["vendor/", "downloads/"];
@@ -158,5 +157,11 @@ export default defineConfig({
     outDir: "dist",
     emptyOutDir: true,
     sourcemap: false,
+    rollupOptions: {
+      input: {
+        main: path.resolve(WORKSPACE_ROOT, "index.html"),
+        policy: path.resolve(WORKSPACE_ROOT, "policy.html"),
+      },
+    },
   },
 });
