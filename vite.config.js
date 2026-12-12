@@ -13,6 +13,7 @@ const PUBLIC_FILES = new Set([
   "dex.svg",
   "empirecodes_logo.jpg",
   "logo.jpg",
+  "policy.html",
 ]);
 
 const ALLOWED_LOCAL_PREFIXES = ["vendor/", "downloads/"];
